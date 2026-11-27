@@ -1,0 +1,31 @@
+# Arduino IDE / arduino-cli build outputs
+build/
+*.hex
+*.elf
+*.eep
+*.bin
+*.map
+*.lst
+*.sym
+*.lss
+*.d
+*.o
+*.a
+
+# Editor & IDE state
+.vscode/
+.arduino/
+.pio/
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# LibreOffice lock files (for docs/)
+.~lock.*
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
